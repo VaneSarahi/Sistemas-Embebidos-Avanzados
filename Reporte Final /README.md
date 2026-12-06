@@ -179,9 +179,7 @@ Adicionalmente, se desarrolló un dashboard en Python utilizando Streamlit para 
 - [ ] Almacenamiento permanente del historial.
 - [ ] Investigación de la relación entre biometría y estado emocional.
 
-## 👩‍💻 Equipo de desarrollo
-
-Proyecto desarrollado en el Tecnológico de Monterrey.
+## 👩‍💻 Equipo
 
 - Ana Chávez
 - Vanessa Salazar
@@ -193,8 +191,3 @@ Proyecto desarrollado en el Tecnológico de Monterrey.
 **Proyecto:** M.I.L.A.G.R.O.  
 **Fecha de presentación:** 2 de diciembre de 2025.
 
----
-
-**M.I.L.A.G.R.O. — Tecnología, biometría e ingeniería al servicio del bienestar.**
-
-> Nota: Este proyecto es un prototipo académico y experimental. Las mediciones y clasificaciones presentadas no sustituyen dispositivos médicos ni evaluaciones profesionales.
